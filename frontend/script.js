@@ -1,5 +1,5 @@
 // ===== 1. Configuration =====
-const API_URL = 'http://localhost:3000/api';
+const API_URL = 'https://todo-app-7zzk.onrender.com/api';
 const LIMIT = 5; // nombre de tâches par page
 
 let currentPage = 1;
