@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mes tâches</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+
+    <!-- Partie 1 : connexion / inscription -->
+    <section id="auth-section">
+      <h1>Mes tâches</h1>
+      <p class="subtitle">Organisez votre journée simplement.</p>
+
+      <div class="tabs">
+        <button id="tab-login" class="tab active">Connexion</button>
+        <button id="tab-register" class="tab">Inscription</button>
+      </div>
+
+      <form id="login-form">
+        <input type="email" id="login-email" placeholder="E-mail">
+        <input type="password" id="login-password" placeholder="Mot de passe">
+        <button type="submit" class="btn-primary">Se connecter</button>
+      </form>
+
+      <form id="register-form" class="hidden">
+        <input type="text" id="register-name" placeholder="Nom">
+        <input type="email" id="register-email" placeholder="E-mail">
+        <input type="password" id="register-password" placeholder="Mot de passe (6 caractères minimum)">
+        <button type="submit" class="btn-primary">Créer mon compte</button>
+      </form>
+
+      <p id="auth-message" class="message"></p>
+    </section>
+
+    <!-- Partie 2 : les tâches -->
+    <section id="tasks-section" class="hidden">
+      <header class="top-bar">
+        <h1>Mes tâches</h1>
+        <div>
+          <span id="user-name"></span>
+          <button id="logout-btn" class="btn-link">Déconnexion</button>
+        </div>
+      </header>
+
+      <form id="task-form">
+        <input type="text" id="task-input" placeholder="Nouvelle tâche...">
+        <button type="submit" class="btn-primary">Ajouter</button>
+      </form>
+
+      <p id="task-message" class="message"></p>
+
+      <div class="filters">
+        <button data-filter="all" class="filter active">Toutes</button>
+        <button data-filter="todo" class="filter">À faire</button>
+        <button data-filter="done" class="filter">Terminées</button>
+      </div>
+
+      <ul id="task-list"></ul>
+      <p id="empty-message" class="empty hidden">Aucune tâche pour le moment.</p>
+
+      <div class="pagination">
+        <button id="prev-btn">Précédent</button>
+        <span id="page-info"></span>
+        <button id="next-btn">Suivant</button>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
