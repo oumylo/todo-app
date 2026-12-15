@@ -2,6 +2,10 @@
 
 A task manager where each user signs up, logs in and manages their own tasks.
 
+**Live demo:** https://todo-app-front-ro60.onrender.com
+**API:** https://todo-app-7zzk.onrender.com/api/health
+
+
 ## Features
 
 - Sign up and log in with JWT authentication (passwords hashed with bcrypt)
@@ -18,6 +22,7 @@ A task manager where each user signs up, logs in and manages their own tasks.
 - **Back end:** Node.js, Express
 - **Database:** MySQL
 - **Tests:** Jest, Supertest
+- **Hosting:** Render (API and static front end), TiDB Cloud (MySQL-compatible database)
 
 ## API endpoints
 
